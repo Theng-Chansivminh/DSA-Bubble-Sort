@@ -135,24 +135,24 @@ After every sorting round, the program displays the current array.
 
 ## Program Structure
 
-| Component | Purpose |
-|---|---|
-| `count_index` | Stores the index of the last array element |
-| `display(arr)` | Prints the complete array |
-| `insert(arr)` | Inserts a value at a position |
-| `delete_array(arr)` | Deletes a value at a position |
-| `search(arr)` | Finds the first and all matching indexes |
-| `bubble_ascending(arr)` | Sorts the array in ascending order |
-| `bubble_descending(arr)` | Sorts the array in descending order |
-| `array_menu<T>()` | Runs the menu for a selected data type |
-| `main()` | Lets the user select `int`, `float`, or `string` |
+| Component                | Purpose                                          |
+| ------------------------ | ------------------------------------------------ |
+| `count_index`            | Stores the index of the last array element       |
+| `display(arr)`           | Prints the complete array                        |
+| `insert(arr)`            | Inserts a value at a position                    |
+| `delete_array(arr)`      | Deletes a value at a position                    |
+| `search(arr)`            | Finds the first and all matching indexes         |
+| `bubble_ascending(arr)`  | Sorts the array in ascending order               |
+| `bubble_descending(arr)` | Sorts the array in descending order              |
+| `array_menu<T>()`        | Runs the menu for a selected data type           |
+| `main()`                 | Lets the user select `int`, `float`, or `string` |
 
 ## Complexity
 
-| Operation | Average Time Complexity |
-|---|---|
-| Display | O(n) |
-| Insert | O(n) |
-| Delete | O(n) |
-| Search | O(n) |
-| Bubble Sort | O(n²) |
+| Operation   | Average Time Complexity |
+| ----------- | ----------------------- |
+| Display     | O(n)                    |
+| Insert      | O(n)                    |
+| Delete      | O(n)                    |
+| Search      | O(n)                    |
+| Bubble Sort | O(n²)                   |
