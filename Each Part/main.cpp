@@ -71,6 +71,7 @@ void array_menu()
             bubble_descending(arr);
             break;
         case 7:
+            cout << "---Thank you for using our program!---\n";
             exit(0);
         default:
             cout << "Invalid choice.\n";
